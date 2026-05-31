@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Carta para Winter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="carta_winter.css" />
+  </head>
+  <body>
+    <div class="envlope-wrapper">
+      <div id="envelope" class="close">
+        <div id="click-message" class="hidden">
+          Clique na carta para abrir
+          <div class="arrow">➜</div>
+        </div>
+        <div class="front flap"></div>
+        <div class="front pocket"></div>
+        <div class="letter" id="preview-letter">
+          <div class="words line1">To: Winter</div>
+          <div class="words line2">Querida Winter,</div>
+          <div class="words line3">queria te falar algumas coisas,</div>
+          <div class="words line4">então escrevi esta carta.</div> 
+        </div>
+      </div>
+    </div>
+    <div id="reader" class="hidden">
+      <div class="page active">
+        <img src="winter_page1.jpeg" alt="Página 1">
+      </div>
+      <div class="page">
+        <img src="winter_page2.jpeg" alt="Página 2">
+      </div>
+      <div class="navigation">
+        <button id="prev-page">← Voltar</button>
+        <button id="next-page">Próxima Página →</button>
+      </div>
+    </div>
+    <div class="reset">
+      <button id="open">Open</button>
+      <button id="reset">Close</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="carta_winter.js"></script>
+  </body>
+</html>
